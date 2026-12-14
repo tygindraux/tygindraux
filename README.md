@@ -1,3 +1,3 @@
 ### Hello, I'm Tyler! 👋 🌱⚡
 
-I lead strategy, product, and service design in Brooklyn. I help organizations cut through complexity and make change stick. You can find me at [tylergindraux.com](https://tylergindraux.com/)
+I lead strategy, product, and service design for complex services. I help teams untangle messy problems, decide what to build, and see it through to delivery. You can find me at [tylergindraux.com](https://tylergindraux.com/)
